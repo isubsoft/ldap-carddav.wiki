@@ -13,14 +13,14 @@ Each vCard property name key is an array with below configuration keys. If a vCa
 `field_name (mandatory)`: The name of the backend field to which the data of the property should be stored. In case the vCard property is a composite value property this key could also be an array. To map a composite value property to individual backend fields check `conf/vcard_metadata.json` for logical names of the components of a composite value.  
 
 `field_data_format (optional)`: The data format of the backend field. Possible values are as below.  
-                                text (default): Stores value as text  
-                                binary: Stores value as binary  
+                                text (default): Stores value as text.  
+                                binary: Stores value as binary.  
 
 `field_data_mediatype (optional)`: The MIME type of the data which is accepted to be stored in the `field_name`. Defaults to 'text/ascii'.  
 
 `parameters (optional)`: vCard parameter(s) to match for `field_name` to be selected for storing the value.  
 
-`map_component_separator (mandatory if the vCard property is a composite value property and field_name is not an array)`: The character to use as a separator for component values in a composite backend field.  
+`map_component_separator (mandatory if the vCard property is a composite value property and field_name is not an array)`: The character to use as a separator for component values in a composite backend field. Below is an example.  
 
 `'ADR' => [`  
 `          'field_name' => 'postalAddress',`  
