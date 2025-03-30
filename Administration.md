@@ -1,0 +1,14 @@
+# Managing sync database
+The utility (`syncdb.php`) to manage the sync database is present in the directory `src/App`. Switch to this directory before running the utility.
+
+## Initialization
+The sync database must be initialized before using this application. Execute the below to perform the same.  
+`php syncdb.php init`  
+
+## Managing address books
+If you want to list/add/rename/delete an address book, execute the below and follow the prompts.  
+`php syncdb.php`
+
+This application will not process any address book which is not present in the conf file or in the sync database. Also the following parameters of an address book in the conf file must match the values in the sync database.  
+`user_specific`  
+`writable`  
