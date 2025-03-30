@@ -3,12 +3,12 @@
 The `'fieldmap'` key in an address book configuration is an array which provides the mapping of vCard properties to one or multiple backend fields. All the backend field names provided here should be unique.
 
 `'fieldmap' => [ 'vcard_property_name_1' => [ ... ],`  
-`                'vcard_property_name_2' => [ ... ],`  
+`                'vcard_property_name_2' => [ [ ... ], [ ... ], ... ],`  
 `                ...`  
 `                'vcard_property_name_N' => [ ... ]`  
 `              ];`  
 
-Each vCard property name key is an array with below configuration keys. If a vCard property value needs to stored in different backend fields based on vCard parameters then vCard property name key is set of array with each array having below configuration keys.
+Each vCard property name key is an array with below configuration keys. If a vCard property value needs to stored in different backend fields based on it's parameters then vCard property name key is set of array with each array having below configuration keys.  
 
 `field_name (mandatory)`: The name of the backend field to which the data of the property should be stored. In case the vCard property is a composite value property this key could also be an array. To map a composite value property to individual backend fields check `conf/vcard_metadata.json` for logical names of the components of a composite value.  
 
