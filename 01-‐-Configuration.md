@@ -1,6 +1,6 @@
 # Creating a field map
 
-The `'fieldmap'` key in an address book configuration is an array which provides the mapping of vCard properties to one or multiple backend fields. All the backend field names provided here should also be unique.
+The `'fieldmap'` key in an address book configuration is an array which provides the mapping of vCard properties to one or multiple backend fields. All the backend field names provided here should be unique.
 
 `'fieldmap' => [ 'vcard_property_name_1' => [ ... ],`  
 `                'vcard_property_name_2' => [ ... ],`  
