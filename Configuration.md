@@ -10,4 +10,9 @@ The 'fieldmap' key in an address book configuration is an array which provides t
 
 Each vCard property name key is another array with below configuration keys
 
-`field_name (mandatory)`: The name of the backend field to which the data of the property should be stored. In case the vCard property is a composite value property this key could also be an array.
+`field_name (mandatory)`: The name of the backend field to which the data of the property should be stored. In case the vCard property is a composite value property this key could also be an array.  
+`field_data_format (optional)`: The data format of the backend field. Possible values are as below.
+                                text (default): Stores value as text
+                                binary: Stores value as binary  
+`field_data_mediatype (optional)`: The MIME type of the data which is accepted to be stored in the `field_name`. Defaults to 'text/ascii'.
+`parameters (optional)`: vCard parameter to match for `field_name` to be selected for storing the value.  
