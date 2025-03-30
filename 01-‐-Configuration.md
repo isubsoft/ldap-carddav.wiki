@@ -20,6 +20,6 @@ Each vCard property name key is another array with below configuration keys
 
 `parameters (optional)`: vCard parameter(s) to match for `field_name` to be selected for storing the value.  
 
-`map_component_separator (mandatory if field_name is not an array)`: The character to use as a separator for component values in a composite backend field.  
+`map_component_separator (mandatory if the vCard property is a composite value property and field_name is not an array)`: The character to use as a separator for component values in a composite backend field.  
 
 `reverse_map_parameter_index (optional)`: vCard parameters to be added from `parameters` when creating a vCard from a backend contact.
