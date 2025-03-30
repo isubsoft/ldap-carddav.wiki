@@ -17,6 +17,7 @@ Each vCard property name key is another array with below configuration keys
                                 binary: Stores value as binary  
 
 `field_data_mediatype (optional)`: The MIME type of the data which is accepted to be stored in the `field_name`. Defaults to 'text/ascii'.  
+
 `parameters (optional)`: vCard parameter(s) to match for `field_name` to be selected for storing the value.  
 
 `map_component_separator (mandatory if field_name is not an array)`: The character to use as a separator for component values in a composite backend field.  
