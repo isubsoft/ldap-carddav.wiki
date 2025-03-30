@@ -12,3 +12,7 @@ If you want to list/add/rename/delete an address book, execute the below and fol
 This application will not process any address book which is not present in the conf file or in the sync database. Also the following parameters of an address book in the conf file must match the values in the sync database.  
 `user_specific`  
 `writable`  
+
+## Managing users
+If you want to delete a user, execute the below and follow the prompts.  
+`php syncdb.php`
