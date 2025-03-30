@@ -1,5 +1,5 @@
 # Managing sync database
-The utility (`syncdb.php`) to manage the sync database is present in the directory `src/App`. Switch to this directory before running the utility.
+The utility (`syncdb.php`) to manage the sync database is present in the directory `src/App`. Switch to this directory before running the utility. If using sqlite as your sync database product execute this utility as a user who has write permissions on the database file.
 
 ## Initialization
 The sync database must be initialized before using this application. Execute the below to perform the same.  
