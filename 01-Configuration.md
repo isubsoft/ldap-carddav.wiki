@@ -6,7 +6,7 @@ The `'fieldmap'` key in an address book configuration is an array which provides
 `                'vcard_property_name_2' => [ [ ... ], [ ... ], ... ],`  
 `                ...`  
 `                'vcard_property_name_N' => [ ... ]`  
-`              ];`  
+`              ],`  
 
 Each vCard property name key is an array with below configuration keys. If a vCard property value needs to stored in different backend fields based on it's parameters then vCard property name key is set of array with each array having the same configuration keys as below. The `'group_fieldmap'` field is analogous to `'fieldmap'` for a contact group and has the same configuration keys as below.  
 
