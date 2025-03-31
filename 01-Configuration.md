@@ -27,4 +27,4 @@ Each vCard property name key is an array with below configuration keys. If a vCa
 `          'map_component_separator' => '$'`  
 `         ],`  
 
-* `reverse_map_parameter_index (optional)`: vCard parameters to be added from `parameters` when generating a vCard from a backend contact.
+* `reverse_map_parameter_index (optional)`: vCard parameters to be added from `parameters` when generating a vCard from a backend contact. Defaults to first `parameters` array if `parameters` is defined.
