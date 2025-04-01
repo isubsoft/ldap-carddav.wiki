@@ -5,7 +5,7 @@ A virtual host configuration file can be created as below.
 
 `<VirtualHost *:80>`  
 `    ServerName ldap-carddav`  
-`    ServerAdmin admin@isubsoft.com`  
+`    ServerAdmin admin@example.org`  
 `    `  
 `    # The DocumentRoot is also required`  
 `    DocumentRoot <doc_root_path>`  
