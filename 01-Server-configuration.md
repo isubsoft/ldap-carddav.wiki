@@ -14,9 +14,9 @@ A virtual host configuration file can be created as below.
 `    RewriteRule ^/(.*)$ /server.php [L]`  
 `    `  
 `    # Error logging`  
-`		 php_flag log_errors on`  
-`		 php_flag display_errors off`  
-`		 php_value error_log /var/log/apache2/error.log`  
+`    php_flag log_errors on`  
+`    php_flag display_errors off`  
+`    php_value error_log /var/log/apache2/error.log`  
 `    `  
 `    # Output buffering needs to be off, to prevent high memory usage`  
 `    php_flag output_buffering off`  
