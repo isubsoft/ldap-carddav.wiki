@@ -1,1 +1,3 @@
-Welcome to the ldap-carddav wiki!
+Welcome to the Wiki!
+
+Please check the wiki pages for information on particular topics.
