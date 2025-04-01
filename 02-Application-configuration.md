@@ -1,6 +1,6 @@
 Most of simple configuration keys are documented in file `conf/conf.php.example`. For the ones which require advanced configuration are documented below.
 
-# Creating an address book field map
+# Creating a field map for address book contacts
 
 The `'fieldmap'` key in an address book configuration is an array which provides the mapping of vCard properties to one or multiple backend fields. All the backend field names provided here should be unique.
 
