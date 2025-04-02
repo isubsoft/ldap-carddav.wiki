@@ -1,3 +1,5 @@
 Welcome to the Wiki!
 
-Please check the wiki pages for information on particular topics.
+Checkout a demonstration video here - [https://youtu.be/Vf66oWI6Cp0](https://youtu.be/Vf66oWI6Cp0)
+
+Checkout the wiki pages for more information on a particular topic.
