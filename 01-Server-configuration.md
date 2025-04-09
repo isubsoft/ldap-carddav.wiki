@@ -1,6 +1,12 @@
 # Web server configuration
 
-## Apache
+## Apache2
+Enable the below modules  
+
+`rewrite`  
+`socache_shmcb`  
+`headers`  
+
 A virtual host configuration file can be created as below.
 
 `<VirtualHost *:80>`  
