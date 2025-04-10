@@ -1,7 +1,7 @@
 # Web server configuration
 
 ## Apache2
-Enable the below modules  
+Enable the below modules.  
 
 `rewrite`  
 `socache_shmcb`  
@@ -17,7 +17,12 @@ A virtual host configuration file can be created as below.
 `    DocumentRoot <doc_root_path>`  
 `    `  
 `    RewriteEngine On`  
+`    `  
+`    # If using mod_php use below`  
 `    RewriteRule ^/(.*)$ /server.php [L]`  
+`    `  
+`    # If using FastCGI use below instead`  
+`    #RewriteRule ^/(.*)$ /server.php [E=HTTP_AUTHORIZATION:%{HTTP:Authorization},L]`  
 `    `  
 `    # Error logging`  
 `    php_flag log_errors on`  
