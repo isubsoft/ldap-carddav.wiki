@@ -7,7 +7,7 @@ Enable the below modules.
 `socache_shmcb`  
 `headers`  
 
-Contents of a virtual host configuration file (as an example) is given below.
+Contents of virtual host configuration file (as an example) is given below.
 
 `<VirtualHost *:80>`  
 `    ServerName ldap-carddav`  
