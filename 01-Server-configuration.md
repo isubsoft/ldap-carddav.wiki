@@ -21,8 +21,11 @@ A virtual host configuration file can be created as below.
 `    # If using mod_php use below`  
 `    RewriteRule ^/(.*)$ /server.php [L]`  
 `    `  
-`    # If using FastCGI use below instead`  
+`    # If using FastCGI use below instead of above`  
 `    #RewriteRule ^/(.*)$ /server.php [E=HTTP_AUTHORIZATION:%{HTTP:Authorization},L]`  
+`    `  
+`    # PHP flags if using mod_php. If using FastCGI comment out PHP flags below`  
+`    # and add them to FastCGI server.`  
 `    `  
 `    # Error logging`  
 `    php_flag log_errors on`  
