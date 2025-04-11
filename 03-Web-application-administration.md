@@ -15,4 +15,10 @@ This application will not process any address book which is not present in the c
 
 ## Managing users
 If you want to delete a user, execute the below and follow the prompts.  
-`php syncdb.php`
+`php syncdb.php`  
+
+# Tuning
+
+## Adjusting max size of processed contact
+
+If you get HTTP status code 413 when trying to add/update a contact uncomment `max_size` configuration key in conf file and update the value.
