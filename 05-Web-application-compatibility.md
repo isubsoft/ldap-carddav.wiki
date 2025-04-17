@@ -1,6 +1,6 @@
 # Hosting environment
 ## HTTP server
-(Must support WebDAV methods and also should be able to execute PHP either natively or via FCGI proxy)
+(Must support WebDAV methods and also should be able to execute PHP either natively or via FastCGI proxy)
 * Apache2
 * Nginx
 
