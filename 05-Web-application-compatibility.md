@@ -1,10 +1,11 @@
 # Hosting environment
-## HTTP servers
+## HTTP server
 (Must support WebDAV methods)
 * Apache2
 * Nginx
 
-## Databases
+## Database
+(Must have PHP PDO drivers)
 * SQLite
 
 ## PHP 
