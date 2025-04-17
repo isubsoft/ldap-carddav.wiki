@@ -21,4 +21,4 @@ If you want to delete a user, execute the below and follow the prompts.
 
 ## Adjusting max size of processed contact
 
-If you get HTTP status code 413 when trying to add/update a contact check `max_size` address book configuration key in conf/conf.php.example file and update it in your conf file appropriately.
+If you get HTTP status code 413 when trying to add/update a contact check `max_size` address book configuration key in conf/conf.php.example file and update it in the conf file appropriately.
