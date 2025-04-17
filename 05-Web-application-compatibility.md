@@ -15,7 +15,10 @@
 
 ## Memory
 * Minimum 128 MB
-* Recommended 512 MB  
+* Recommended 512 MB
+
+# Contacts backend (directory servers having support for LDAP v3)
+* OpenLDAP  
 
 # CardDAV clients
 * Mozilla Thunderbird native CardDAV client - [https://www.thunderbird.net/](https://www.thunderbird.net/)
