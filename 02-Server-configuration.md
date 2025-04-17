@@ -48,4 +48,4 @@ Contents of virtual host configuration file (as an example) is given below.
 
 # Sync database
 1. Database used as sync database must have referential integrity (foreign keys) enforced.
-2. Has triggers enabled.
+2. Has database triggers enabled.
