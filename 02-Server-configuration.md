@@ -1,4 +1,4 @@
-# Web server configuration
+# Web server
 
 ## Apache2
 Enable the below modules.  
@@ -45,3 +45,7 @@ Contents of virtual host configuration file (as an example) is given below.
 `    # SabreDAV is not compatible with mbstring function overloading`  
 `    php_flag mbstring.func_overload off`  
 `</VirtualHost>`
+
+# Sync database
+1. Database used as sync database must have referential integrity (foreign keys) enforced.
+2. Has triggers enabled.
