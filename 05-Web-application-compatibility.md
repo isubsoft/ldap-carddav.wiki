@@ -4,7 +4,7 @@
 * Apache2
 * Nginx
 
-## Database
+## Database (sync)
 (Must have PHP PDO drivers)
 * SQLite 
  
