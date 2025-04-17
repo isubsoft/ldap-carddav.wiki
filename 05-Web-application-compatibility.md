@@ -1,5 +1,6 @@
 # Hosting environment
-## HTTP servers (having support for WebDAV methods)
+## HTTP servers
+(Must support WebDAV methods)
 * Apache2
 * Nginx
 
@@ -17,7 +18,8 @@
 * Minimum 128 MB
 * Recommended 512 MB
 
-# Contacts backend (directory servers having support for LDAP v3)
+# Contacts backend
+(Directory servers supporting LDAP v3)
 * OpenLDAP  
 
 # CardDAV clients
