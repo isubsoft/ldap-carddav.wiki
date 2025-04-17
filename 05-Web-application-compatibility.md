@@ -16,7 +16,8 @@ Support for the following are planned
 
 ## PHP 
 (Apache mod_php / PHP-FPM)
-* Version 7.3 and higher
+* Version 5.5 and higher
+* Version 7.1 recommended for better vCard v3.0 compatibility with vCard v4.0
 
 ## Disk space 
 (Installation)
