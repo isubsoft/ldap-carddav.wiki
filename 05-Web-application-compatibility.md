@@ -27,13 +27,13 @@ Support for the following are planned
 * Minimum 128 MB
 * Recommended 512 MB
 
-# Contacts backend / LDAP server
+# Backend
 (Directory servers supporting LDAP v3)
 * OpenLDAP
 
 Note: Others may also work but have not been tested.  
 
-# CardDAV clients
+# CardDAV client
 * Mozilla Thunderbird native CardDAV client - [https://www.thunderbird.net/](https://www.thunderbird.net/)
 * Mozilla Thunderbird CardBook extension - [https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/](https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/)
 * Gnome Evolution native CardDAV client.  
