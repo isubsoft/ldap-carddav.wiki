@@ -7,10 +7,12 @@
 ## Databases
 * SQLite
 
-## PHP (Apache mod_php / PHP-FPM)
+## PHP 
+(Apache mod_php / PHP-FPM)
 * Version 7.3 and higher
 
-## Disk space (Installation)
+## Disk space 
+(Installation)
 * Minimum 10 MB free
 * Recommended 50 MB free
 
