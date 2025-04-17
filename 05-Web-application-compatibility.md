@@ -27,7 +27,7 @@ Support for the following are planned
 * Minimum 128 MB
 * Recommended 512 MB
 
-# Contacts backend
+# Contacts backend / LDAP server
 (Directory servers supporting LDAP v3)
 * OpenLDAP
 
