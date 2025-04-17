@@ -6,7 +6,13 @@
 
 ## Database
 (Must have PHP PDO drivers)
-* SQLite
+* SQLite 
+ 
+Support for the following are planned
+* MySQL
+* PostgreSQL
+* SQL Server
+* Oracle
 
 ## PHP 
 (Apache mod_php / PHP-FPM)
@@ -23,9 +29,13 @@
 
 # Contacts backend
 (Directory servers supporting LDAP v3)
-* OpenLDAP  
+* OpenLDAP
+
+Note: Others may also work but have not been tested.  
 
 # CardDAV clients
 * Mozilla Thunderbird native CardDAV client - [https://www.thunderbird.net/](https://www.thunderbird.net/)
 * Mozilla Thunderbird CardBook extension - [https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/](https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/)
-* Gnome Evolution native CardDAV client.
+* Gnome Evolution native CardDAV client.  
+
+Note: Others may also work but have not been tested.
