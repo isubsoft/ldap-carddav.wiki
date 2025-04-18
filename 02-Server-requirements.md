@@ -1,6 +1,43 @@
-# Web server
+# Hosting environment
+## HTTP server
+(Requires support for WebDAV methods and PHP execution support either natively or via FastCGI proxy)
+* Apache2
+* Nginx
 
-## Apache2
+## Sync database
+(Requires a relational database with transaction, referential integrity (foreign keys) and PHP PDO driver support)
+* SQLite 
+ 
+Support for the following are planned
+* MySQL
+* PostgreSQL
+* SQL Server
+* Oracle
+
+## PHP 
+(Requires Apache mod_php / PHP-FPM)
+* Version 5.5 and higher
+* Version 7.1 recommended for better vCard v3.0 compatibility with vCard v4.0
+
+## Disk space 
+(Installation)
+* Minimum 10 MB free
+* Recommended 50 MB free
+
+## Memory
+* Minimum 128 MB
+* Recommended 512 MB
+
+# Backend
+(Requires directory server with LDAP v3 support)
+* OpenLDAP
+
+Note: Other products may also work but have not been tested.  
+
+# Configuration
+## Web server
+
+### Apache2
 Enable the below modules.  
 
 `rewrite`  
@@ -46,6 +83,6 @@ Contents of virtual host configuration file (as an example) is given below.
 `    php_flag mbstring.func_overload off`  
 `</VirtualHost>`
 
-# Sync database
+## Sync database
 1. Database used as sync database must have transactions and referential integrity constraint (foreign keys) enforced.
 2. Must support database triggers.
