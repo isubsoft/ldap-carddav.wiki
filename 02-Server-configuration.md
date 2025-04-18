@@ -47,5 +47,5 @@ Contents of virtual host configuration file (as an example) is given below.
 `</VirtualHost>`
 
 # Sync database
-1. Database used as sync database must have referential integrity (foreign keys) enforced.
+1. Database used as sync database must have transactions and referential integrity constraint (foreign keys) enforced.
 2. Must support database triggers.
