@@ -5,7 +5,7 @@
 * Nginx
 
 ## Sync database
-(Requires a relational database with transaction, referential integrity (foreign keys) and PHP PDO driver support)
+(Requires a relational database with transaction, referential integrity (foreign keys), triggers and PHP PDO driver support)
 * SQLite 
  
 Support for the following are planned
