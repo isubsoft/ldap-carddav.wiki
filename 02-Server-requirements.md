@@ -35,7 +35,7 @@ Support for the following are planned
 Note: Other products may also work but have not been tested.  
 
 # Configuration
-## Web server
+## HTTP server
 
 ### Apache2
 Enable the below modules.  
