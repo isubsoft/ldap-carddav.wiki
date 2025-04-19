@@ -1,4 +1,4 @@
-# Address book applications
+# Address books
 (Requires CardDAV support)
 ## Desktop
 ### Windows
