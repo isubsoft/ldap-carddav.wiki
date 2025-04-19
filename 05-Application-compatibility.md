@@ -1,5 +1,12 @@
 # Contact applications
-(Requires CardDAV support)
+(Requires CardDAV support)  
+## Mobile
+### Android
+* DAVx5 - [https://www.davx5.com/](https://www.davx5.com/)  
+
+
+![DAVx5 Android CardDAV client](https://github.com/user-attachments/assets/569c53e1-dc9e-4701-98f2-774ee86bcfc4)  
+
 ## Desktop
 ### Windows
 * Mozilla Thunderbird native CardDAV client - [https://www.thunderbird.net/](https://www.thunderbird.net/)
@@ -12,11 +19,4 @@
 Note: Other products may also work but have not been tested.  
 
 
-![Thunderbird CardDAV client](https://github.com/user-attachments/assets/5a8711ff-d73d-4d4a-8103-b355a6a04cee)  
-
-## Mobile
-### Android
-* DAVx5 - [https://www.davx5.com/](https://www.davx5.com/)  
-
-
-![DAVx5 Android CardDAV client](https://github.com/user-attachments/assets/569c53e1-dc9e-4701-98f2-774ee86bcfc4)
+![Thunderbird CardDAV client](https://github.com/user-attachments/assets/5a8711ff-d73d-4d4a-8103-b355a6a04cee)
