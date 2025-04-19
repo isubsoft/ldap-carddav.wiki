@@ -2,7 +2,7 @@
 The utility (`syncdb.php`) to manage the sync database is present in the directory `src/App`. If using SQLite as your sync database product execute this utility as a user who has write permissions on the database file.
 
 ## Initialization
-The sync database must be initialized before using this application. Execute the below to perform the same.  
+The sync database must be initialized before using this application. Make sure your address books are configured correctly in the conf file before you execute the below to initialize the sync database.  
 `php syncdb.php init`  
 
 ## Managing address books
