@@ -37,16 +37,14 @@ Note: Other products may also work but have not been tested.
 # Configuration
 ## HTTP server
 ### Apache2
-(GNU/Linux Debian 11 used as a reference for a minimal test setup)  
-
-Enable the below modules.  
+Enable the below modules (Debian 11 GNU/Linux system is used as a reference for names here).  
 
 `php7.4`  
 `rewrite`  
 `socache_shmcb`  
 `headers`  
 
-Contents of virtual host configuration file (as an example) is given below.
+Contents of virtual host configuration file (example for a minimal test setup) is given below.
 
 `<VirtualHost *:80>`  
 `    ServerName ldap-carddav`  
