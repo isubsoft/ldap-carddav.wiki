@@ -36,10 +36,12 @@ Note: Other products may also work but have not been tested.
 
 # Configuration
 ## HTTP server
-
 ### Apache2
+(GNU/Linux Debian 11 used as a reference for a minimal test setup)  
+
 Enable the below modules.  
 
+`php7.4`  
 `rewrite`  
 `socache_shmcb`  
 `headers`  
