@@ -8,7 +8,7 @@
 (Requires a relational database with transaction, referential integrity (foreign keys), triggers and PHP PDO driver support)
 * SQLite 
  
-Support for the following are planned
+Support for the following is planned
 * MySQL
 * PostgreSQL
 * SQL Server
