@@ -1,4 +1,4 @@
-# Server host
+# Host server
 ## HTTP server
 (Requires support for WebDAV methods and PHP execution support either natively or via FastCGI proxy)
 * Apache2
