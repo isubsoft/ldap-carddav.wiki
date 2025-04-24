@@ -81,7 +81,9 @@ Contents of virtual host configuration file (example for a minimal test setup) i
 `    `  
 `    # SabreDAV is not compatible with mbstring function overloading`  
 `    php_flag mbstring.func_overload off`  
-`</VirtualHost>`
+`</VirtualHost>`  
+
+Refer to SabreDAV documentation here - [https://sabre.io/dav/webservers/](https://sabre.io/dav/webservers/) for more information.
 
 ## Sync database
 1. Must have database transactions enabled.
