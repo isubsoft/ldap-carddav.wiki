@@ -3,7 +3,7 @@
 
 ![CardDAV server for LDAP](https://github.com/user-attachments/assets/fc3d35b0-b0a8-44c3-954c-01de7523d734)  
 
-## LDAP-CardDAV features
+## Features
 1. Authenticate CardDAV users against LDAP server.
 2. Multiple address book support.
 3. Global, shared and private address book support.
