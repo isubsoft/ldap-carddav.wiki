@@ -18,7 +18,7 @@
 Checkout the pages here for more information and resources on a particular topic.  
 
 ## Demo
-Checkout a demonstration video here - [https://www.youtube.com/watch?v=sXhZXPv8dT0](https://www.youtube.com/watch?v=sXhZXPv8dT0)  
+Checkout a demonstration video here - [https://www.youtube.com/watch?v=1DFFZ4PDOrQ](https://www.youtube.com/watch?v=1DFFZ4PDOrQ)  
 
 ## Sales and support
 Email: [admin@isubsoft.com](mailto:admin@isubsoft.com?subject=Query%20regarding%20your%20product%20ldap-carddav)
