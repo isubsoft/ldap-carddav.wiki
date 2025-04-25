@@ -6,3 +6,9 @@
 
 ## Demo
 Checkout a demonstration video here - [https://www.youtube.com/watch?v=sXhZXPv8dT0](https://www.youtube.com/watch?v=sXhZXPv8dT0)  
+
+## Product page
+[https://www.linkedin.com/products/isubsoft-ldapcarddav/](https://www.linkedin.com/products/isubsoft-ldapcarddav/)
+
+## Sales and support
+Email: [admin@isubsoft.com](mailto:admin@isubsoft.com?subject=Query%20regarding%20your%20product%20ldap-carddav)
