@@ -20,5 +20,9 @@ Checkout the pages here for more information and resources on a particular topic
 ## Demo
 Checkout a demonstration video here - [https://www.youtube.com/watch?v=1DFFZ4PDOrQ](https://www.youtube.com/watch?v=1DFFZ4PDOrQ)  
 
-## Sales and support
-Email: [admin@isubsoft.com](mailto:admin@isubsoft.com?subject=Query%20regarding%20your%20product%20ldap-carddav)
+## Commercial support
+We provide paid support to customers through phone, chat and email on weekdays (Mon-Fri 10:00 am to 6:00 pm India Standard Time) and security fixes and other defect fixes on priority. If you need short term or long term paid support please click on the email link below to send us your query.  
+ 
+Email: [admin@isubsoft.com](mailto:admin@isubsoft.com?subject=Query%20regarding%20paid%20support%20of%20your%20product%20ldap-carddav)
+
+You may also message us for paid support on our LinkedIn page [https://www.linkedin.com/company/isubsoft/](https://www.linkedin.com/company/isubsoft/)
