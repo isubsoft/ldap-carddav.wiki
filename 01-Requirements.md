@@ -53,6 +53,7 @@ Contents of virtual host configuration file (example for a minimal test setup) i
 `    # The DocumentRoot is also required`  
 `    DocumentRoot <doc_root_path>`  
 `    `  
+`    # Enabling clean URLs`  
 `    RewriteEngine On`  
 `    `  
 `    # If using mod_php use below`  
