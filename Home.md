@@ -13,7 +13,7 @@
 7. Fully compatible with LDAP address book applications. Contacts are stored in LDAP server as normal directory entries and not as vCards.
 8. Extensive and customizable configuration option to map vCard properties to LDAP attributes including multi-value and composite value properties and attributes.
 9. Contact group support.
-10. Media like contact profile picture support.  
+10. Media like profile picture support.  
 
 Checkout the pages here for more information and resources on a particular topic.  
 
