@@ -62,7 +62,7 @@ Contents of virtual host configuration file (example for a minimal test setup) i
 `    # If using FastCGI use below instead of above`  
 `    #RewriteRule ^/(.*)$ /server.php [E=HTTP_AUTHORIZATION:%{HTTP:Authorization},L]`  
 `    `  
-`    # PHP flags if using mod_php. If using FastCGI comment out PHP flags below`  
+`    # PHP settings if using mod_php. If using FastCGI comment out PHP settings below`  
 `    # and add them to FastCGI server.`  
 `    `  
 `    # Error logging`  
