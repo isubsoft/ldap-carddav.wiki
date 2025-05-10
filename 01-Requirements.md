@@ -87,7 +87,6 @@ Contents of virtual host configuration file (example for a minimal test setup) i
 Refer to SabreDAV documentation here - [https://sabre.io/dav/webservers/](https://sabre.io/dav/webservers/) for more information.
 
 ## Sync database
-(Not applicable for SQLite database)  
 1. Must have database transactions enabled.
 2. Must have referential integrity (foreign keys) enforced.
 3. Must have database triggers enabled.
