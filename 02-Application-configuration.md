@@ -32,5 +32,5 @@ Each vCard property name key is an array with below configuration keys. If a vCa
 * `reverse_map_parameter_index (optional)`: vCard parameters to be added from `parameters` when generating a vCard from a backend contact. Defaults to first `parameters` array if `parameters` is defined.
 
 # Sync database
-The sub keys of `'sync_database'` key in the conf file is used to define connection parameters to sync database.
+The sub keys of `'sync_database'` key in the conf file is used to define connection parameters to sync database. Below are some more description about the same.  
 `options`: This is an array of database connection attributes and their values in the form `[attr1 => val1, attr2 => val2]`
