@@ -94,7 +94,4 @@ Refer to SabreDAV documentation here - [https://sabre.io/dav/webservers/](https:
 Set the following server variables.  
 
 `[mysqld]`  
-`default_storage_engine = InnoDB`  
-`innodb_flush_log_at_trx_commit = 1`  
-`innodb_doublewrite = ON`  
-`innodb_flush_method = fsync or O_DIRECT`
+`default_storage_engine = InnoDB`
