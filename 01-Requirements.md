@@ -89,3 +89,12 @@ Refer to SabreDAV documentation here - [https://sabre.io/dav/webservers/](https:
 1. Must have database transactions enabled.
 2. Must have referential integrity (foreign keys) enforced.
 3. Must have database triggers enabled.
+
+### Mysql
+Set the following server variables.  
+
+`[mysqld]`  
+`default_storage_engine = InnoDB`  
+`innodb_flush_log_at_trx_commit = 1`  
+`innodb_doublewrite = ON`  
+`innodb_flush_method = fsync or O_DIRECT`
