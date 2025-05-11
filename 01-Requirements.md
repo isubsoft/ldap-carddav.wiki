@@ -14,8 +14,7 @@ Support for the following is planned
 * SQL Server
 * Oracle
 
-## PHP 
-(Requires Apache mod_php / PHP-FPM)
+## PHP
 * Version 5.5 and higher
 * Version 7.1 recommended for better vCard v3.0 compatibility with vCard v4.0
 
