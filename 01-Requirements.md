@@ -43,7 +43,7 @@ Enable the below modules (Debian 11 GNU/Linux system is used as a reference for 
 `socache_shmcb`  
 `headers`  
 
-Contents of virtual host configuration file (example for a minimal test setup) is given below.
+Contents of virtual host configuration file (example for a minimal test setup with clean URLs) is given below.
 
 `<VirtualHost *:80>`  
 `    ServerName ldap-carddav`  
