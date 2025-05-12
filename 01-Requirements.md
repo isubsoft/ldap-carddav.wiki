@@ -6,10 +6,10 @@
 
 ## Sync database
 (Requires a relational database with transaction, referential integrity (foreign keys), triggers and PHP PDO driver support)
-* SQLite 
+* SQLite
+* MySQL  
  
 Support for the following is planned
-* MySQL
 * PostgreSQL
 * SQL Server
 * Oracle
