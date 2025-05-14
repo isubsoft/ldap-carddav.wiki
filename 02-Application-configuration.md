@@ -35,5 +35,7 @@ Each vCard property name key is an array with below configuration keys. If a vCa
 The sub keys of `'sync_database'` key in the conf file is used to define connection parameters to sync database. Below is some more description about the sub keys.  
 
 * `options (optional)`: This is an array of database connection attributes and their values in the form `[attr1 => val1, attr2 => val2]`.  
+
 For example `[PDO::ATTR_TIMEOUT => 10, PDO::ATTR_PERSISTENT => true]` sets database connection timeout to 10 secs and turns on database connection reuse.  
+
 More information on the possible attributes and their values is present here - [https://www.php.net/manual/en/pdo.constants.php](https://www.php.net/manual/en/pdo.constants.php) (this application though supports only a subset of the options provided in the link).
