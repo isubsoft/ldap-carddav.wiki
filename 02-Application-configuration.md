@@ -17,6 +17,7 @@ Each vCard property name key is an array with below configuration keys. If a vCa
 * `field_data_format (optional)`: The data format of the backend field. Possible values are as below.  
                                 text (default): Stores value as text.  
                                 binary: Stores value as binary.  
+                                timestamp: Stores value as generalized time.
 
 * `field_data_mediatype (optional)`: The MIME type of the data which is accepted to be stored in the `field_name`. Defaults to 'text/ascii'.  
 
