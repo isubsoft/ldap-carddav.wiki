@@ -14,7 +14,7 @@ Note: Other products may also work but have not been tested.
 ### GNU/Linux
 * Mozilla Thunderbird native CardDAV client - [https://www.thunderbird.net/](https://www.thunderbird.net/) (WebDAV sync compatible)
 * Mozilla Thunderbird CardBook extension - [https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/](https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/)
-* Gnome Evolution native CardDAV client.  
-* KDE Kontact native CardDAV client.  
+* Gnome Evolution native CardDAV client - [https://gnome.pages.gitlab.gnome.org/evolution/help/](https://gnome.pages.gitlab.gnome.org/evolution/help/)  
+* KDE Kontact native CardDAV client - [https://apps.kde.org/en-gb/kaddressbook/](https://apps.kde.org/en-gb/kaddressbook/)  
 
 Note: Other products may also work but have not been tested.  
