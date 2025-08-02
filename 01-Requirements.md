@@ -1,11 +1,11 @@
 # Host
 ## HTTP server
-(Requires support for WebDAV methods and PHP execution support either natively or via FastCGI proxy)
+Requires support for WebDAV methods and PHP execution support either natively or via FastCGI proxy.
 * Apache2
 * Nginx
 
 ## Sync database
-(Requires a relational database with transaction, referential integrity (foreign keys), triggers and PHP PDO driver support)
+Requires a relational database with transaction, referential integrity (foreign keys), triggers and PHP PDO driver support.
 * SQLite
 * MySQL  
  
@@ -19,7 +19,7 @@ Support for the following is planned
 * Version 7.1 recommended for better vCard v3.0 compatibility with vCard v4.0
 
 ## Disk space 
-(Installation)
+Installation
 * Minimum 10 MB free
 * Recommended 50 MB free
 
@@ -28,15 +28,17 @@ Support for the following is planned
 * Recommended 512 MB
 
 # Backend
-(Requires directory server with LDAP v3 support)
+Requires directory server with LDAP v3 support.
 * OpenLDAP
 
 Note: Other products may also work but have not been tested.  
 
 # Configuration
+Debian 11 GNU/Linux system is used as a reference for names here.  
+
 ## HTTP server
 ### Apache2
-Enable the below modules (Debian 11 GNU/Linux system is used as a reference for names here).  
+Enable the below modules.  
 
 `php7.4`  
 `rewrite`  
