@@ -1,5 +1,14 @@
 # Backup 
-Make regular backup (logical or physical) of the sync database.
+Make regular backup of the following.
+1. Sync database (logical or physical).
+2. Directories configured in the following configuration keys in the conf file.
+  
+`datadir` (mandatory)  
+`cachedir` (if using 'local_fs' as the caching backend)
 
-# Data migration
+# Migration
+## Sync database
 If migrating to a new sync database product create the database/schema as per sql/<database_product>/ddl.sql in the new database and import all data from old database into the new database.
+
+## System
+When moving the application from one system to another install the application as usual in the new system and copy the conf file and restore data from your regular backup in the new system.
