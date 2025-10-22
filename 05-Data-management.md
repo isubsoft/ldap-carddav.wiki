@@ -1,9 +1,7 @@
 # Backup 
 Make regular backup of the following.
 1. Sync database (logical or physical).
-2. Directories configured in the following configuration keys in the conf file.
-  
-`datadir` (mandatory)  
+2. Directory configured in the `datadir` configuration key in the conf file.  
 
 # Migration
 ## Sync database
