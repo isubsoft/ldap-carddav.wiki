@@ -11,4 +11,4 @@ Make regular backup of the following.
 If migrating to a new sync database product create the database/schema as per sql/<database_product>/ddl.sql in the new database and import all data from old database into the new database.
 
 ## System
-When moving the application from one system to another install the application as usual in the new system and copy the conf file and restore data from your regular backup in the new system.
+When moving the application from one system to another install the application as usual in the new system. Copy the conf file from the old system to the new system and restore data from your regular backup on to the new system.
