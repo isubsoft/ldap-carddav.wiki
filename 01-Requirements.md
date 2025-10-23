@@ -7,10 +7,10 @@ Requires support for WebDAV methods and PHP execution support either natively or
 ## Sync database
 Requires a relational database with transaction, referential integrity (foreign keys), triggers and PHP PDO driver support.
 * SQLite
-* MySQL  
+* MySQL
+* PostgreSQL  
  
 Support for the following is planned
-* PostgreSQL
 * SQL Server
 * Oracle
 
