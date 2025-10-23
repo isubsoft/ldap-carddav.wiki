@@ -18,6 +18,13 @@ Support for the following is planned
 * Version 5.5 and higher
 * Version 7.1 recommended for better vCard v3.0 compatibility with vCard v4.0
 
+## Caching
+The following backends are supported
+* Local filesystem
+* Memcached
+* APCu
+* Memory
+
 ## Disk space 
 Installation
 * Minimum 10 MB free
