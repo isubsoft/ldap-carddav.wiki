@@ -4,16 +4,17 @@
 ![CardDAV server for LDAP](https://github.com/user-attachments/assets/fc3d35b0-b0a8-44c3-954c-01de7523d734)  
 
 ## Features
-1. Create, edit, rename and delete contacts directly in LDAP directory using CardDAV protocol.
-2. Authenticate CardDAV users against LDAP directory.
+1. Create, edit, rename and delete contacts directly in LDAP server using CardDAV protocol.
+2. Authenticate CardDAV users against LDAP server.
 3. Multiple address book support.
 4. Global, shared and private address book support.
-5. Bidirectional sync between LDAP directory and CardDAV clients (contacts deleted directly in LDAP are deleted in CardDAV clients asynchronously).
+5. Bidirectional sync between LDAP server and CardDAV clients (contacts deleted directly in LDAP are deleted in CardDAV clients asynchronously).
 6. Supports WebDAV sync to get changes from LDAP incrementally.
 7. Fully compatible (and can coexist) with LDAP address book applications.
-8. Extensive and customizable configuration option to map vCard properties to LDAP directory attributes including multi-value and composite value properties and attributes.
+8. Extensive and customizable configuration option to map vCard properties to LDAP server attributes including multi-value and composite value properties and attributes.
 9. Contact group support.
-10. Media like profile picture support for contacts.  
+10. Media like profile picture support for contacts.
+11. Caching support using popular backends like Memcached and APCu.  
 
 Checkout the pages here for more information and resources on a particular topic.  
 
