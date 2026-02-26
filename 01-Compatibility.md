@@ -20,4 +20,4 @@ Note: Other products may also work but have not been tested.
 Note: Other products may also work but have not been tested.  
 
 ## Other
-You can view more information on specific contact applications here (check CardDAV specific notes under them only) - [https://sabre.io/dav/clients/](https://sabre.io/dav/clients/)
+You can view more information on specific contact applications here (check CardDAV specific notes only under them) - [https://sabre.io/dav/clients/](https://sabre.io/dav/clients/)
