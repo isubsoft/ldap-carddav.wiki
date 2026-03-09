@@ -1,5 +1,5 @@
 # Managing sync database
-The utility (`syncdb.php`) to manage the sync database is present in the directory `src/App`. If using SQLite as your sync database product execute this utility as a user who has write permissions on the database file.
+The command line utility (`syncdb.php`) to manage the sync database is present in the directory `src/App`. If using SQLite as your sync database product execute this utility as a user who has write permissions on the database file.
 
 **WARNING**: DO NOT manipulate any data in the sync database directly. Always use the above utility to make changes.  
 
@@ -13,10 +13,11 @@ The sync database must be initialized before using this application. Make sure y
   
 `php syncdb.php init`  
 
-## Managing address books
-If you want to list / add / rename / delete an address book, execute the below and follow the prompts.  
+## Managing users and address books
+To manage users and address books, execute the below and follow the prompts.  
   
-`php syncdb.php`
+`php syncdb.php` - Interactive management of entities.  
+`php syncdb.php manage` - Same as above.  
 
 This application will not process any address book which is not present in the conf file and in the sync database simultaneously.
 
@@ -34,6 +35,27 @@ If you want to delete a user, execute the below and follow the prompts.
 To purge logically deleted records execute the below.  
   
 `php syncdb.php housekeeping`  
+
+# Managing cache
+The command line utility (`cache.php`) to manage cache is present in the directory `src/App`. If using 'local_fs' as your cache backend execute this utility as a user who has write permissions to `cachedir`.
+
+## Show help
+Execute the below to show help information about using this utility.  
+  
+`php cache.php help`  
+
+## Clearing cache
+If you want to clear cache, execute the below and follow the prompts.  
+  
+`php cache.php clear`  
+
+**WARNING**: Clearing cache is NOT RECOMMENDED during normal functioning of the application. Clear cache only when you are seeing outdated data in clients or want to reclaim some space during housekeeping.   
+
+## Housekeeping
+**WARNING**: Currently required only when using 'local_fs' cache backend.  
+If you want to evict stale cache items, execute the below. This useful to permanently delete cache of deleted users and contacts. You can schedule this to run periodically.  
+  
+`php cache.php housekeeping`
 
 # Tuning
 
