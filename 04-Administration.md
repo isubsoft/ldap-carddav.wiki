@@ -35,11 +35,6 @@ To purge logically deleted records execute the below.
   
 `php syncdb.php housekeeping`  
 
-You need to execute the above only occasionally when you want to reclaim space used by logically deleted records. You may have to follow this up with database specific operation like VACUUM FULL, REBUILD or OPTIMIZE on the following tables to actually achieve the same.  
-  
-`cards_user`  
-`cards_backend_map`  
-
 # Tuning
 
 ## Adjusting max size of processed contact
