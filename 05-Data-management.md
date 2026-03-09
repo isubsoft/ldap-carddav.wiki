@@ -11,4 +11,4 @@ Backup the following before and after they are modified.
 If migrating to a new sync database product create the database/schema as per sql/<database_product>/ddl.sql in the new database and import all data from old database into the new database.
 
 ## System
-When moving the application from one system to another install the application as usual in the new system. Optionally copy `cachedir` directory (if using 'local_fs' as the caching backend) from the old system to the new system and restore data and conf file from your backup on to the new system.
+When moving the application from one system to another install the application as usual in the new system. Optionally copy `cachedir` directory (if using 'local_fs' as the caching backend) from the old system to the new system. Restore data and conf file from your backup to the new system.
