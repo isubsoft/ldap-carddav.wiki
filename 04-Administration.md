@@ -13,11 +13,12 @@ The sync database must be initialized before using this application. Make sure y
   
 `php syncdb.php init`  
 
-## Managing users and address books
+## Managing address books
 To manage users and address books, execute the below and follow the prompts.  
   
 `php syncdb.php` - Interactive management of entities.  
 `php syncdb.php manage` - Same as above.  
+`php syncdb.php manage addressbook` - Interactive management of address books.  
 
 This application will not process any address book which is not present in the conf file and in the sync database simultaneously.
 
@@ -29,7 +30,9 @@ Also the following parameters of an address book in the conf file must match the
 ## Managing users
 If you want to delete a user, execute the below and follow the prompts.  
   
-`php syncdb.php`  
+`php syncdb.php` - Interactive management of entities.  
+`php syncdb.php manage` - Same as above.  
+`php syncdb.php manage user` - Interactive management of users.  
 
 ## Housekeeping
 To purge logically deleted records execute the below.  
@@ -49,10 +52,11 @@ If you want to clear cache, execute the below and follow the prompts.
   
 `php cache.php clear`  
 
-**WARNING**: Clearing cache is NOT RECOMMENDED during normal functioning of the application. Clear cache only when you are seeing outdated data in clients or want to reclaim some space during housekeeping.   
+**WARNING**: Clearing cache is NOT RECOMMENDED during normal functioning of the application as it have a significant impact on application performance. Clear cache only when you are seeing outdated data in clients or want to reclaim some space during housekeeping.   
 
 ## Housekeeping
-**WARNING**: Currently required only when using 'local_fs' cache backend.  
+**NOTE**: Currently required only when using 'local_fs' cache backend.  
+  
 If you want to evict stale cache items, execute the below. This useful to permanently delete cache of deleted users and contacts. You can schedule this to run periodically.  
   
 `php cache.php housekeeping`
