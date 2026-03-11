@@ -48,7 +48,7 @@ Execute the below to show help information about using this utility.
 `php cache.php help`  
 
 ## Clearing cache
-**WARNING**: Clearing cache will delete/invalidate all items in the cache including ones set by other applications. Also it is NOT RECOMMENDED during normal functioning of the application as it can have a significant impact on application performance. Clear cache only when you are seeing outdated data in clients or want to reclaim some space during housekeeping.  
+**WARNING**: Clearing cache will delete/invalidate all items in the cache including the ones set by other applications. Also it is NOT RECOMMENDED during normal functioning of the application as it can have a significant impact on application performance. Clear cache only when you are seeing outdated data in clients.  
 <br/>
 If you want to clear cache, execute the below and follow the prompts.  
   
