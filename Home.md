@@ -1,5 +1,5 @@
 # Introduction
-**Welcome**! to the [ldap-carddav](https://github.com/isubsoft/ldap-carddav) wiki. ldap-carddav is a CardDAV server with LDAP as authentication and contacts backend.  
+**Welcome**! to the [ldap-carddav](https://github.com/isubsoft/ldap-carddav) wiki. ldap-carddav is a CardDAV server with a LDAP server as contacts and authentication backend.  
 
 ![CardDAV server for LDAP](https://github.com/user-attachments/assets/fc3d35b0-b0a8-44c3-954c-01de7523d734)  
 
