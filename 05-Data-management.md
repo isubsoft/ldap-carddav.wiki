@@ -14,6 +14,9 @@ Backup the following before and after they are modified.
 ## Data directory
 Move the directory pointed to by `datadir` configuration key in the conf file to new location. Update `datadir` configuration key in the conf file to new location.
 
+## Cache directory
+Move the directory pointed to by `cachedir` configuration key in the conf file to new location. Update `cachedir` configuration key in the conf file to new location.
+
 ## Sync database
 If migrating to a new sync database product create the database/schema as per sql/<database_product>/ddl.sql in the new database and import all data from old database into the new database. Update `dsn` key (and others as required) under `sync_database` key in the conf file to point to the new database product.
 
