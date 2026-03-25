@@ -1,6 +1,8 @@
 # Contact applications
 (Requires CardDAV support)  
 ## Mobile
+### iOS/OSx/macOS 
+* Native contacts app [https://apps.apple.com/us/app/contacts/](https://apps.apple.com/us/app/contacts/) (webdav sync compatible)
 ### Android
 * DAVx5 - [https://www.davx5.com/](https://www.davx5.com/) (webdav sync compatible)  
 
