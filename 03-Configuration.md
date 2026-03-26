@@ -21,11 +21,21 @@ Each vCard property name key is an array with below configuration keys. If a vCa
   * `binary`: Stores value as binary.  
 <br/>For example  
 `'PHOTO' => [`  
-`	[`  
-`		'field_name' => 'jpegPhoto',`  
-`		'field_data_format' => 'binary',`  
-`		'field_data_mediatype' => ['image/jpeg', 'image/png']`  
-`	]`  
+`  // Mapping a picture`  
+`  [`  
+`    'field_name' => 'photo',`  
+`    'field_data_format' => 'binary',`  
+`    'field_data_mediatype' => ['image/g3fax'], // List of mediatype which a `  
+`                                               // binary backend field will accept`  
+`  ],`  
+`   `  
+`  // Mapping profile picture`  
+`  [`  
+`    'field_name' => 'jpegPhoto',`  
+`    'field_data_format' => 'binary',`  
+`    'field_data_mediatype' => ['image/jpeg', 'image/png'], // List of mediatype which a `  
+`                                                           // binary backend field will accept`  
+`  ]`  
 `]`<br/><br/>
   * `timestamp`: Stores value as generalized time.  
 <br/>For example  
