@@ -15,8 +15,8 @@ Support for the following is planned
 * Oracle
 
 ## PHP
-* Version 5.6 and higher
-* Version 7.1 recommended for better vCard v3.0 compatibility with vCard v4.0
+* Version 5.6 and higher 
+* Version 7.1 or higher recommended for better vCard v3.0 compatibility with vCard v4.0
 
 ## Caching
 The following backends are supported
