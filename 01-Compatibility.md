@@ -3,6 +3,8 @@
 ## Mobile
 ### iOS 
 * Native contacts app [https://apps.apple.com/us/app/contacts/id1069512615](https://apps.apple.com/us/app/contacts/id1069512615) (webdav sync compatible)
+### iPadOS 
+* Native contacts app (webdav sync compatible)
 ### Android
 * DAVx5 - [https://www.davx5.com/](https://www.davx5.com/) (webdav sync compatible)  
 
@@ -10,8 +12,8 @@ Note: Other products may also work but have not been tested.
 
 
 ## Desktop
-### OSx/macOS 
-* Native contacts app [https://apps.apple.com/us/app/contacts/id1069512615](https://apps.apple.com/us/app/contacts/id1069512615) (webdav sync compatible)
+### Mac OS/OS X 
+* Native contacts app (webdav sync compatible)
 ### Windows
 * Mozilla Thunderbird native CardDAV client - [https://www.thunderbird.net/](https://www.thunderbird.net/) (webdav sync compatible)
 * Mozilla Thunderbird CardBook extension - [https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/](https://addons.thunderbird.net/en-us/thunderbird/addon/cardbook/)
