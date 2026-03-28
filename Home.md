@@ -1,8 +1,8 @@
 # Introduction
 **Welcome**! to the [ldap-carddav](https://github.com/isubsoft/ldap-carddav) wiki. ldap-carddav is a CardDAV server with a LDAP server as contacts and authentication backend. Checkout the pages here for more information and resources on a particular topic.
-<br/>
+<br/><br/>
 ![CardDAV server for LDAP](https://github.com/user-attachments/assets/fc3d35b0-b0a8-44c3-954c-01de7523d734)
-<br/><br/><br/>
+<br/><br/><br/><br/>
 ## Installation (using composer)
 `composer create-project isubsoft/ldap-carddav --prefer-dist`
 
