@@ -95,7 +95,8 @@ Contents of virtual host configuration file (example for a minimal test setup wi
 Refer to SabreDAV documentation here - [https://sabre.io/dav/webservers/](https://sabre.io/dav/webservers/) for more information.
 
 ## Sync database
-### Mysql
+Default configuration is OK for supported products for sync database. In case the below is/are not part of default configuration of the database product it needs to be applied.
+### Mysql / MariaDB
 Set the following server variables.  
 
 `[mysqld]`  
