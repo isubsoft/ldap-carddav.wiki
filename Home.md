@@ -16,6 +16,9 @@ Checkout a demonstration video here - [https://www.youtube.com/watch?v=1DFFZ4PDO
 ### Basic support
 Please use the discussions/issues forum here to log your queries/defects.
 
+### Membership support
+You can support our developers and maintainers via Patreon membership - [https://www.patreon.com/c/isubsoft/membership](https://www.patreon.com/c/isubsoft/membership)
+
 ### Commercial support
 We provide paid support to customers through phone, chat and email on weekdays (Mon-Fri 10:00 am to 6:00 pm India Standard Time) and security fixes and other defect fixes on priority. If you need short term or long term paid support please click on the email link below to send us your query.  
  
