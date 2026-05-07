@@ -34,6 +34,9 @@ Installation
 * Minimum 128 MB
 * Recommended 512 MB
 
+## System clock
+This application uses UNIX timestamp of the system to synchronize changes between the clients and the backend. Make sure the system clock shows correct time or is periodically synchronized with a NTP server.
+
 # Backend
 Requires directory server with LDAP v3 support.
 * OpenLDAP
