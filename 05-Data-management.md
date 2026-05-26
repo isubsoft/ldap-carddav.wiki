@@ -18,7 +18,7 @@ Move the directory pointed to by `datadir` configuration key in the conf file to
 Move the directory pointed to by `cachedir` configuration key in the conf file to new location. Update `cachedir` configuration key in the conf file to new location.
 
 ## Sync database
-If migrating to a new sync database product create the database/schema as per sql/<database_product>/ddl.sql in the new database and import all data from old database into the new database. Update `dsn` key (and others as required) under `sync_database` key in the conf file to point to the new database product.
+Check DATA_MIGRATION file.
 
 ## Application
 When moving the application from one system to another install the same version of the application in the new system as usual. Restore data and configuration from your backup to the new system. Optionally copy `cachedir` directory (if using 'local_fs' as the caching backend) from the old system to the new system.
