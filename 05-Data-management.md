@@ -60,4 +60,13 @@ The below mentioned steps can be used to migrate existing sync database data (so
 
 ### Loading SQL dump
 
-1. Load the `ldap_carddav_data_dump.sql` file in target database. Use native database tools for the same.
+1. Load the `ldap_carddav_data_dump.sql` file in target database. Use native database tools for the same. Examples are given below.
+
+#### MariaDB / Mysql
+`mysql -u <username> <dbname> < ldap_carddav_data_dump.sql`
+
+#### PostgreSQL
+`psql --dbname <dbname> -c 'SET search_path TO <schema>' -f ldap_carddav_data_dump.sql`
+
+#### SQLite
+`sqlite <syncdb_file> < ldap_carddav_data_dump.sql`
