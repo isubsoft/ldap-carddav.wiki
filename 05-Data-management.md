@@ -60,4 +60,4 @@ The below mentioned steps can be used to migrate existing sync database data (so
 
 ### Loading SQL dump
 
-1. Load the `ldap_carddav_data_dump.sql` file in target database.
+1. Load the `ldap_carddav_data_dump.sql` file in target database. Use native database tools for the same.
