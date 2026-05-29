@@ -66,3 +66,13 @@ If you want to evict stale cache items, execute the below. This useful to perman
 ## Adjusting max size of processed contact
 
 If you get HTTP status code 413 when trying to add/update a contact check `max_size` address book configuration key in conf/conf.php.example file and update it in the conf file appropriately.
+
+# Application upgrade
+****WARNING****
+1. DO NOT attempt any of the below mentioned migration activities before creating a reliable backup of application data. Check [backup](../05-Data-management#backup) section for more details.
+2. DO NOT attempt any of the below mentioned migration activities while the application is online as it may result in data corruption and/or data inconsistency.  
+
+The below mentioned steps define the process to upgrade the application to a higher release.  
+1. Install a higher release of the application as per it's INSTALL file.
+2. Follow steps provided in the UPGRADE_DATABASE file (if present) in the higher release.
+3. Restore backup as needed.
