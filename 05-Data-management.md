@@ -61,6 +61,3 @@ The below mentioned steps can be used to migrate existing sync database data (so
 ### Loading SQL dump
 
 1. Load the `ldap_carddav_data_dump.sql` file in target database.
-
-## Application
-When moving the application from one system to another install the same version of the application in the new system. Restore data and configuration from your backup to the new system. Optionally copy `cachedir` directory (if using 'local_fs' as the caching backend) from the old system to the new system.
