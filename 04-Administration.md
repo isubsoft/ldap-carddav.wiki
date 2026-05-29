@@ -74,5 +74,5 @@ If you get HTTP status code 413 when trying to add/update a contact check `max_s
 
 The below mentioned steps define the process to upgrade the application to a higher release.  
 1. Install a higher release of the application as per it's INSTALL file.
-2. Follow steps provided in the UPGRADE_DATABASE file (if present) in the higher release.
+2. Follow steps provided in the UPGRADE_DATABASE file (if present) in the higher release to upgrade the data/database.
 3. Restore backup as needed.
