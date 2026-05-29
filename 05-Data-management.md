@@ -11,7 +11,7 @@ Backup the following before and after their contents are modified.
 
 # Migration
 ****WARNING****
-1. DO NOT attempt any of the below mentioned migration activities before creating a reliable backup of application data. Check [backup](05-Data-management#backup) section for more details.
+1. DO NOT attempt any of the below mentioned migration activities before creating a reliable backup of application data. Check [backup](#backup) section for more details.
 2. DO NOT attempt any of the below mentioned migration activities while the application is online as it may result in data corruption and/or data inconsistency.
 ## Data directory
 Move the directory pointed to by `datadir` configuration key in the conf file to new location. Update `datadir` configuration key in the conf file to new location.
