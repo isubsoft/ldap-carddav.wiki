@@ -20,7 +20,7 @@ Move the directory pointed to by `datadir` configuration key in the conf file to
 Move the directory pointed to by `cachedir` configuration key in the conf file to new location. Update `cachedir` configuration key in the conf file to new location.
 
 ## Sync database
-The below mentioned steps can be used to migrate existing sync database data (source database) to a target sync database containing database structure and column types compatible with source database.
+The below mentioned steps can be used to migrate existing sync database data (source database) to a target sync database containing compatible database structure and column types with source database.
 
 ### Creating SQL dump
 
