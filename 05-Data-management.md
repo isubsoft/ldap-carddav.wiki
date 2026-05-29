@@ -21,4 +21,4 @@ Move the directory pointed to by `cachedir` configuration key in the conf file t
 Check DATA_MIGRATION file.
 
 ## Application
-When moving the application from one system to another install the same version of the application in the new system as usual. Restore data and configuration from your backup to the new system. Optionally copy `cachedir` directory (if using 'local_fs' as the caching backend) from the old system to the new system.
+When moving the application from one system to another install the same version of the application in the new system. Restore data and configuration from your backup to the new system. Optionally copy `cachedir` directory (if using 'local_fs' as the caching backend) from the old system to the new system.
