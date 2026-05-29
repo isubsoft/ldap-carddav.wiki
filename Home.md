@@ -14,7 +14,7 @@ Checkout a demonstration video here - [https://www.youtube.com/watch?v=1DFFZ4PDO
 
 ## Support
 ### Basic support
-Please use the discussions/issues forum here to log your queries/defects.
+Please use the discussions/issues forum here to log your queries/defects respectively.
 
 ### Membership support
 You can support our developers and maintainers via Patreon membership - [https://www.patreon.com/c/isubsoft/membership](https://www.patreon.com/c/isubsoft/membership)
