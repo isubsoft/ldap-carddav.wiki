@@ -69,7 +69,7 @@ If you get HTTP status code 413 when trying to add/update a contact check `max_s
 
 # Application upgrade
 ****WARNING****
-1. DO NOT attempt any of the below mentioned migration activities before creating a reliable backup of application data. Check [backup](../05-Data-management#backup) section for more details.
+1. DO NOT attempt any of the below mentioned migration activities before creating a reliable backup of application data. Check [backup](../wiki/05-Data-management#backup) section for more details.
 2. DO NOT attempt any of the below mentioned migration activities while the application is online as it may result in data corruption and/or data inconsistency.  
 
 The below mentioned steps define the process to upgrade the application to a higher release.  
