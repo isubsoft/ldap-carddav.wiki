@@ -3,11 +3,13 @@
 <br/><br/>
 ![CardDAV server for LDAP](https://github.com/user-attachments/assets/fc3d35b0-b0a8-44c3-954c-01de7523d734)
 <br/><br/><br/>
-## Installation
+## Download
 ### Standard method (using composer)
-`composer create-project isubsoft/ldap-carddav --prefer-dist`
+Download latest stable release: `composer create-project isubsoft/ldap-carddav --prefer-dist`  
+Download latest pre-release: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="beta"`  
+Download latest from master branch: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="dev"`  
 ### Other methods
-Check `INSTALL` file in source code repository.
+Clone the code repository - [Github code repository](https://github.com/isubsoft/ldap-carddav.git)
 
 ## Demo
 Checkout a demonstration video here - [https://www.youtube.com/watch?v=1DFFZ4PDOrQ](https://www.youtube.com/watch?v=1DFFZ4PDOrQ)  
