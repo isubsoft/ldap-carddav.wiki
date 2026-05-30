@@ -15,6 +15,9 @@
 1. Go to the [releases](https://github.com/isubsoft/ldap-carddav/releases) page and download the source code archive from a release and extract the archive.  
 2. Alternatively clone the source code repository (`git clone 'https://github.com/isubsoft/ldap-carddav.git'`) and switch to the version you need. Run 'composer update' to install the dependencies.  
 
+## Installation
+Check INSTALL file in the downloaded application folder.
+
 ## Demo
 Checkout a demonstration video here - [Youtube](https://www.youtube.com/watch?v=1DFFZ4PDOrQ).  
 
