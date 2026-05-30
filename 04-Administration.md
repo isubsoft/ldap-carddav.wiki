@@ -77,6 +77,6 @@ The below mentioned steps define the process to upgrade the application to a hig
 2. Replace the existing application directory using a higher release of the application. See [download](../wiki#download) section for more details.  
 Example: `rm -Rf ldap-carddav && composer create-project isubsoft/ldap-carddav --prefer-dist`
 3. Follow steps provided in the UPGRADE_DATABASE file (if present) in the higher release to upgrade the database.
-4. Restore directory/file backup residing inside application directory as applicable.
-5. Restore `conf` directory inside application directory from backup.
+4. Restore file/directory backup residing inside application directory as applicable.
+5. Restore `conf` directory backup inside application directory.
 6. Make sure file/directory permissions are as per "-- Application file/directory permissions" section of the INSTALL file.
