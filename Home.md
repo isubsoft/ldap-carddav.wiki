@@ -19,7 +19,7 @@ Checkout a demonstration video here - [Youtube](https://www.youtube.com/watch?v=
 
 ## Support
 ### Basic support
-Please use the discussions/issues forum here to log your queries/defects respectively.
+Please use the [discussions](https://github.com/isubsoft/ldap-carddav/discussions) / [issues](https://github.com/isubsoft/ldap-carddav/issues) forum here to log your queries / defects respectively.
 
 ### Membership support
 You can support our developers and maintainers via [Patreon](https://www.patreon.com/c/isubsoft/membership) membership.
