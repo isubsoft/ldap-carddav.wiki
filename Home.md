@@ -5,15 +5,14 @@
 <br/><br/><br/>
 ## Download
 ### Standard method (using composer)
-Download latest stable release: `composer create-project isubsoft/ldap-carddav --prefer-dist`  
-Download latest pre-release: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="beta"`  
-Download latest from master branch: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="dev"`  
-Download an older release: `composer create-project isubsoft/ldap-carddav:<release_version> --prefer-dist`  
+1. Download latest stable release: `composer create-project isubsoft/ldap-carddav --prefer-dist`  
+2. Download latest pre-release: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="beta"`  
+3. Download latest from master branch: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="dev"`  
+4. Download an older release: `composer create-project isubsoft/ldap-carddav:<release_version> --prefer-dist`  
 
 ### Other methods
-Go to the [releases](https://github.com/isubsoft/ldap-carddav/releases) page and download the source code archive from a release and extract the archive.  
-
-Alternatively clone the source code repository (`git clone 'https://github.com/isubsoft/ldap-carddav.git'`) and switch to the version you need. Run 'composer update' to install the dependencies.  
+1. Go to the [releases](https://github.com/isubsoft/ldap-carddav/releases) page and download the source code archive from a release and extract the archive.  
+2. Alternatively clone the source code repository (`git clone 'https://github.com/isubsoft/ldap-carddav.git'`) and switch to the version you need. Run 'composer update' to install the dependencies.  
 
 ## Demo
 Checkout a demonstration video here - [Youtube](https://www.youtube.com/watch?v=1DFFZ4PDOrQ).  
