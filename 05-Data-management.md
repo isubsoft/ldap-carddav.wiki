@@ -22,7 +22,7 @@ Move the directory pointed to by `cachedir` configuration key in the conf file t
 ## Sync database
 The below mentioned steps can be used to migrate existing sync database data (source database) to a target sync database containing compatible database structure and column types with source database.
 
-### Creating SQL dump
+### Create SQL dump
 
 1. Create data-only SQL dump of source database excluding below mentioned tables. Use native database tools for the same.  
 `cards_user`  
@@ -58,7 +58,7 @@ The below mentioned steps can be used to migrate existing sync database data (so
 `sqlite <syncdb_file> '.dump' | grep -i '^\s*INSERT\s\+INTO\s\+' | grep -iv '^\s*INSERT\s\+INTO\s\+\(cards_addressbook\|cards_user\|cards_system_user\)\s\+' >> ldap_carddav_syncdb_data_dump.sql`
 
 
-### Loading SQL dump
+### Load SQL dump
 
 1. Load the `ldap_carddav_syncdb_data_dump.sql` file in target database. Use native database tools for the same. Examples are given below.
 
