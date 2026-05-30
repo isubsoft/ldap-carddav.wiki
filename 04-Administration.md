@@ -79,4 +79,4 @@ Example: `rm -Rf ldap-carddav && composer create-project isubsoft/ldap-carddav -
 3. Follow steps provided in the UPGRADE_DATABASE file (if present) in the higher release to upgrade the database.
 4. Restore directory/file backup residing inside application directory as applicable.
 5. Restore `conf` directory inside application directory from backup.
-6. Make sure file/directory permissions are as per "-- Application file/folder permissions" section of the INSTALL file.
+6. Make sure file/directory permissions are as per "-- Application file/directory permissions" section of the INSTALL file.

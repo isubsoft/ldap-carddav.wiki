@@ -18,7 +18,7 @@ Install `composer` on your system using the system's package management or follo
 2. Alternatively clone the source code repository (`git clone 'https://github.com/isubsoft/ldap-carddav.git'`) and switch to the version you need. Run 'composer update' to install the dependencies.  
 
 ## Installation
-Check INSTALL file in the downloaded application folder.
+Check INSTALL file in the downloaded application folder/directory.
 
 ## Demo
 Checkout a demonstration video here - [Youtube](https://www.youtube.com/watch?v=1DFFZ4PDOrQ).  
