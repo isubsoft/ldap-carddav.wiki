@@ -5,7 +5,7 @@
 <br/><br/><br/>
 ## Download
 ### Standard method (using composer)
-1. Install composer on your system using the system's package management or follow download instructions from this page - [composer](https://getcomposer.org/download/).
+1. Install composer on your system using the system's package management or follow download instructions on this page - [composer](https://getcomposer.org/download/).
 2. Download latest stable release: `composer create-project isubsoft/ldap-carddav --prefer-dist`  
 3. Download latest pre-release: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="beta"`  
 4. Download latest from master branch: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="dev"`  
