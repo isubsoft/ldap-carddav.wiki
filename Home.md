@@ -4,7 +4,7 @@
 ![ldap-carddav - A CardDAV server for LDAP](https://github.com/user-attachments/assets/fc3d35b0-b0a8-44c3-954c-01de7523d734)
 <br/><br/><br/>
 ## Download
-**NOTE**: It is recommended to install `composer` on your system using the system's package management or by following download instructions on this page - [composer](https://getcomposer.org/download/). `Composer` can be used to download the application and/or manage it's dependencies.
+**NOTE**: It is recommended to install `composer` on your system using the system's package manager or by following download instructions on this page - [composer](https://getcomposer.org/download/). `Composer` can be used to download the application and/or manage it's dependencies.
 
 ### Standard method (using composer)
 1. Download latest stable release: `composer create-project isubsoft/ldap-carddav --prefer-dist`  
