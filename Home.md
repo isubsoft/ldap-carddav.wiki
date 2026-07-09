@@ -12,10 +12,13 @@
 3. Download latest from master branch: `composer create-project isubsoft/ldap-carddav --prefer-dist --stability="dev"`  
 4. Download a specific release: `composer create-project isubsoft/ldap-carddav:<release_version> --prefer-dist`  
 
-### Other methods
+### Other methods (requires composer)
 1. Go to the [releases](https://github.com/isubsoft/ldap-carddav/releases) page and download the source code archive from a release and extract the archive.  
 Alternatively clone the source code repository (`git clone 'https://github.com/isubsoft/ldap-carddav.git'`) and switch to the version you need.
-3. Run `composer update` to install dependencies.  
+3. Run `composer update` to install dependencies.
+
+### Other methods (composer not required)
+1. Go to the [releases](https://github.com/isubsoft/ldap-carddav/releases) page and download the package archive with dependencies for your PHP version from a release and extract the archive. 
 
 ## Installation
 Check the INSTALL file in the downloaded application folder/directory.
