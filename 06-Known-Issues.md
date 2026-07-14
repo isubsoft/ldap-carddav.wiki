@@ -1,6 +1,6 @@
 Below are a list of known issues and their possible workarounds.
 
-## Contacts fail to create/update in LDAP
-1. When using a graphical user interface (GUI) based CardDAV client like Mozilla Thunderbird's native CardDAV address book, the client may fail to show when a contact failed to create/update in LDAP. This may happen due to factors such as the contact may be missing data for a mandatory LDAP attribute (based on the field map of the address book in the conf file) or the contact may not have compatible data for a LDAP attribute like the telephone number. The user may never come to know of such a failure as the client may not show any sync status information against the contact and the associated reason for failure in the GUI.  
+## Contacts fail to create/update
+1. When using a graphical user interface (GUI) based CardDAV client like Mozilla Thunderbird's native CardDAV address book, the client may fail to show when a contact failed to create/update in LDAP. This may happen due to factors such as the contact may be missing data for a mandatory LDAP attribute (based on the field map of the address book in the conf file) or the contact may not have compatible data for a LDAP attribute like the telephone number. The user may never come to know of such a failure as the client may not show any sync status information against the contact and the associated reason for failure in the GUI.<br /><br />
 **Workaround**
 It is important for the user to make sure that all required values are filled and all values are in correct format while creating, updating and importing contact(s) via CardDAV clients. Users can also use native debugging tools or sync logs provided by the CardDAV client to see why the contact failed to create/update.
