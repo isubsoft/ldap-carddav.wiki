@@ -51,11 +51,11 @@ Debian 11 GNU/Linux system is used as a reference for names here.
 Enable the below modules.  
 
 `php7.4`  
-`rewrite`  
-`socache_shmcb`  
+`setenvif`  
 `headers`  
+`socache_shmcb`  
 
-Contents of virtual host configuration file (example for a minimal test setup with clean URLs) is given below.
+Contents of virtual host configuration file (example for a minimal setup) is given below.
 
 `<VirtualHost *:80>`  
 `    ServerName ldap-carddav`  
