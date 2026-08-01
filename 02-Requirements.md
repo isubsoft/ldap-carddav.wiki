@@ -61,19 +61,40 @@ Contents of virtual host configuration file (example for a minimal test setup wi
 `    ServerName ldap-carddav`  
 `    ServerAdmin admin@example.org`  
 `    `  
-`    # The DocumentRoot is also required`  
-`    DocumentRoot <doc_root_path>`  
+`    # Replace the place holder <app_dir> everywhere in this conf file with the`  
+`    # absolute filesystem path of the application directory without the trailing`  
+`    # front slash.`  
 `    `  
-`    # Start rewrite engine`  
-`    RewriteEngine On`  
+`    DocumentRoot "<app_dir>"`  
 `    `  
-`    # If using mod_php use below`  
-`    RewriteRule ^/(.*)$ /server.php [L]`  
+`    DirectoryIndex index.html`  
+`    Options -Indexes`  
 `    `  
-`    # If using FastCGI use below instead of above`  
-`    #RewriteRule ^/(.*)$ /server.php [E=HTTP_AUTHORIZATION:%{HTTP:Authorization},L]`  
+`    # Rules for processing clean URLs`  
+`    <IfModule mpm_prefork_module>`  
+`      AliasMatch "^/.*$" "<app_dir>/server.php"`  
+`    </IfModule>`  
 `    `  
-`    # PHP settings if using mod_php. If using FastCGI comment out PHP settings below`  
+`    <IfModule !mpm_prefork_module>`  
+`      SetEnvIf Authorization "^(.*)$" "HTTP_AUTHORIZATION=$1"`  
+`      AliasMatch "^/.*$" "<app_dir>/server.php"`  
+`    </IfModule>`  
+`    `  
+`    # Deny access to all files/directories in application directory by default`  
+`    <Directory "<app_dir>/">`  
+`      Require all denied`  
+`    </Directory>`  
+`    `  
+`    # Allow access only to required files in the application directory`  
+`    <Directory "<app_dir>/server.php">`  
+`      Require all granted`  
+`    </Directory>`  
+`    `  
+`    <Directory "<app_dir>">`  
+`      DirectoryIndex server.php`  
+`    </Directory>`  
+`    `  
+`    # PHP flags if using mod_php. If using FastCGI comment out PHP flags below`  
 `    # and add them to FastCGI server.`  
 `    `  
 `    # Error logging`  
