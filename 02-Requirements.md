@@ -70,9 +70,10 @@ Contents of virtual host configuration file (example for a minimal setup) is giv
 `    DirectoryIndex index.html`  
 `    Options -Indexes`  
 `    `  
-`    # Rules for processing clean URLs`  
+`    AliasMatch "^/.*$" "<app_dir>/server.php"`  
+`    `  
 `    <IfModule php_module>`  
-`      AliasMatch "^/.*$" "<app_dir>/server.php"`  
+`      # If using mod_php`  
 `      `  
 `      # Needed PHP flags.`  
 `      `  
@@ -96,7 +97,7 @@ Contents of virtual host configuration file (example for a minimal setup) is giv
 `    </IfModule>`  
 `    `  
 `    <IfModule !php_module>`  
-`      AliasMatch "^/.*$" "<app_dir>/server.php"`  
+`      # If not using mod_php`  
 `      SetEnvIf Authorization "^(.*)$" "HTTP_AUTHORIZATION=$1"`  
 `      `  
 `      # Add PHP flags defined above to FastCGI server.`  
