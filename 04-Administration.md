@@ -75,7 +75,7 @@ If you get HTTP status code 413 when trying to add/update a contact check `max_s
 The below mentioned steps define the process to upgrade the application to a higher release.  
 1. Create a backup of the application data. Check [backup](../wiki/05-Data-management#backup) section for more details.
 2. Replace the existing application directory using a higher release of the application. See [download](../wiki#download) section for more details.  
-Example: `rm -Rf ldap-carddav && composer create-project isubsoft/ldap-carddav --prefer-dist`
+Example: `rm -Rf ldap-carddav && composer create-project isubsoft/ldap-carddav:<release_version> --prefer-dist`
 3. Follow steps provided in the UPGRADE_DATABASE file (if present) in the higher release to upgrade the database.
 4. Restore `datadir` backup inside application directory (if applicable according to your `datadir` location in the conf file).
 5. Restore `conf` directory backup inside application directory.
