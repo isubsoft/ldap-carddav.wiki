@@ -20,8 +20,8 @@ Support for the following is planned
 
 ## Caching
 The following backends are supported
-* Local filesystem
 * Memcached
+* Local filesystem
 * APCu
 * Memory
 
