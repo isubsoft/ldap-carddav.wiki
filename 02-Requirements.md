@@ -15,8 +15,7 @@ Support for the following is planned
 * SQL Server
 
 ## PHP / PHP-FPM
-* Version 5.6 or higher 
-* Version 7.1 or higher recommended for better vCard v3.0 compatibility with vCard v4.0
+* Version 7.1 or higher
 
 ## Caching
 The following backends are supported
