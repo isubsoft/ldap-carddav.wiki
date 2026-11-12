@@ -35,7 +35,7 @@ Installation
 * Recommended 512 MB
 
 ## System clock
-This application uses UNIX timestamp of the system to synchronize changes between the clients and the backend. Make sure the system clock shows correct time or is periodically synchronized with a NTP server.
+This application uses the system clock to synchronize changes between the clients and the backend. Make sure the system clock shows correct time or is periodically synchronized with a time server like NTP.
 
 # Backend
 Requires directory server with LDAP v3 support.
