@@ -22,7 +22,7 @@ To manage users and address books, execute the below and follow the prompts.
 
 This application will not process any address book which is not present in the conf file and in the sync database simultaneously.
 
-Also the following parameters of an address book in the conf file must match the values in the sync database. If you change these values in the conf file, use the utility above to delete the address book and add it back to the sync database.  
+Also the following parameters of an address book in the conf file must match the values in the sync database.  
   
 `user_specific`  
 `writable`  
